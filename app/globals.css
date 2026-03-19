@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+:root {
+  height: 100%;
+}
+
+body {
+  @apply bg-white text-slate-900 antialiased;
+}
+
+.app-shell {
+  @apply flex min-h-screen bg-white;
+}
+
+.app-sidebar {
+  @apply w-64 bg-[#47cac2] text-white flex flex-col;
+}
+
+.app-sidebar-header {
+  @apply px-6 py-5 border-b border-white/20 flex items-center gap-2;
+}
+
+.app-sidebar-title {
+  @apply text-lg font-semibold tracking-tight;
+}
+
+.app-sidebar-section-title {
+  @apply px-6 mt-6 mb-2 text-xs font-semibold uppercase text-white/80;
+}
+
+.app-sidebar-nav {
+  @apply flex-1 px-2 space-y-1;
+}
+
+.app-sidebar-nav-item {
+  @apply flex items-center gap-2 px-4 py-2.5 text-sm rounded-xl text-white/95 hover:bg-white/15 cursor-pointer transition-colors;
+}
+
+.app-main {
+  @apply flex-1 flex flex-col;
+}
+
+.app-header {
+  @apply h-14 bg-white border-b border-slate-200 flex items-center justify-between px-6;
+}
+
+.app-header-title {
+  @apply text-sm font-medium text-slate-700;
+}
+
+.app-header-meta {
+  @apply text-xs text-slate-400;
+}
+
+.app-content {
+  @apply flex-1 p-6;
+}
+
+.app-card {
+  @apply bg-white rounded-xl shadow-sm border border-slate-100;
+}
+
+.kbd {
+  @apply inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white/80 px-1.5 py-0.5 text-[10px] font-medium text-slate-700;
+}
+
